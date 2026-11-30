@@ -1,4 +1,4 @@
-FROM hysds/pge-base:HC-675_HC-677
+FROM hysds/pge-base:develop
 
 MAINTAINER malarout "Namrata.Malarout@jpl.nasa.gov"
 LABEL description="Lightweight System Jobs"
